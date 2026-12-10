@@ -88,8 +88,8 @@ day-50-insect-catch-game/
 
 ## 🔗 Boshqa challenjlarim
 
-- 🚀 [36 kunlik JavaScript challenji](https://github.com/Mr-uzbek/36-day-javascript-challenge)
-- 🥋 [Codewars yechimlari](https://github.com/Mr-uzbek/CodeWars)
+- 🚀 [36 kunlik JavaScript challenji](https://github.com/maxmudbekuz/36-day-javascript-challenge)
+- 🥋 [Codewars yechimlari](https://github.com/maxmudbekuz/CodeWars)
 
 ---
 
