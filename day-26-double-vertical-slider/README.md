@@ -1,26 +1,26 @@
-# Day 26 · Double Vertical Slider
+# 26-kun · Double Vertical Slider
 
-> A two-part vertical slider that moves in opposite directions.
+> Ikki qismi qarama-qarshi tomonga harakatlanadigan vertikal slayder.
 
 | | |
 |---|---|
-| 📅 **Date** | Jan 3, 2027 |
-| 🛠 **Tech** | HTML · CSS · JavaScript |
-| 🚦 **Status** | ⬜ Not started |
+| 📅 **Sana** | 3-yanvar, 2027 |
+| 🛠 **Texnologiyalar** | HTML · CSS · JavaScript |
+| 🚦 **Holat** | ⬜ Boshlanmagan |
 | 🌐 **Live demo** | — |
 
-## ✨ Features
+## ✨ Imkoniyatlar
 
-- _Add the features after building the project._
+- _Loyihani qurib bo'lgach, imkoniyatlarini shu yerga yoz._
 
-## 🧠 What I learned
+## 🧠 Nimani o'rgandim
 
-- _One or two new things from this project._
+- _Shu loyihadan bir-ikkita yangi narsa._
 
-## 📸 Preview
+## 📸 Ko'rinishi
 
-_Add a screenshot here._
+_Bu yerga skrinshot qo'y._
 
 ---
 
-[← Back to all projects](../README.md)
+[← Barcha loyihalarga qaytish](../README.md)

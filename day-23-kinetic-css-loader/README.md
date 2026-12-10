@@ -1,26 +1,26 @@
-# Day 23 · Kinetic CSS Loader
+# 23-kun · Kinetic CSS Loader
 
-> An animated loader made with CSS only.
+> Faqat CSS bilan yasalgan animatsiyali loader.
 
 | | |
 |---|---|
-| 📅 **Date** | Dec 31, 2026 |
-| 🛠 **Tech** | HTML · CSS · JavaScript |
-| 🚦 **Status** | ⬜ Not started |
+| 📅 **Sana** | 31-dekabr, 2026 |
+| 🛠 **Texnologiyalar** | HTML · CSS · JavaScript |
+| 🚦 **Holat** | ⬜ Boshlanmagan |
 | 🌐 **Live demo** | — |
 
-## ✨ Features
+## ✨ Imkoniyatlar
 
-- _Add the features after building the project._
+- _Loyihani qurib bo'lgach, imkoniyatlarini shu yerga yoz._
 
-## 🧠 What I learned
+## 🧠 Nimani o'rgandim
 
-- _One or two new things from this project._
+- _Shu loyihadan bir-ikkita yangi narsa._
 
-## 📸 Preview
+## 📸 Ko'rinishi
 
-_Add a screenshot here._
+_Bu yerga skrinshot qo'y._
 
 ---
 
-[← Back to all projects](../README.md)
+[← Barcha loyihalarga qaytish](../README.md)

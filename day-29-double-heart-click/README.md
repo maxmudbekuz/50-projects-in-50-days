@@ -1,26 +1,26 @@
-# Day 29 · Double Heart Click
+# 29-kun · Double Heart Click
 
-> Double-click an image to show a heart and count the likes.
+> Rasmga ikki marta bosilganda yurakcha chiqadi va layklar sanaladi.
 
 | | |
 |---|---|
-| 📅 **Date** | Jan 6, 2027 |
-| 🛠 **Tech** | HTML · CSS · JavaScript |
-| 🚦 **Status** | ⬜ Not started |
+| 📅 **Sana** | 6-yanvar, 2027 |
+| 🛠 **Texnologiyalar** | HTML · CSS · JavaScript |
+| 🚦 **Holat** | ⬜ Boshlanmagan |
 | 🌐 **Live demo** | — |
 
-## ✨ Features
+## ✨ Imkoniyatlar
 
-- _Add the features after building the project._
+- _Loyihani qurib bo'lgach, imkoniyatlarini shu yerga yoz._
 
-## 🧠 What I learned
+## 🧠 Nimani o'rgandim
 
-- _One or two new things from this project._
+- _Shu loyihadan bir-ikkita yangi narsa._
 
-## 📸 Preview
+## 📸 Ko'rinishi
 
-_Add a screenshot here._
+_Bu yerga skrinshot qo'y._
 
 ---
 
-[← Back to all projects](../README.md)
+[← Barcha loyihalarga qaytish](../README.md)
