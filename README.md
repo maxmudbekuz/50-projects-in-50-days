@@ -2,7 +2,7 @@
 
 > **HTML, CSS va JavaScript** bilan 50 ta mini loyiha — har kuni bittadan.
 >
-> ⏸ **To'xtatilgan.** Hozir asosiy e'tibor — [JavaScript kursi](https://github.com/maxmudbekuz/36-day-javascript-challenge) va [Codewars](https://github.com/maxmudbekuz/CodeWars). Kurs tugagach, **22-fevral, 2027**dan boshlanadi (→ 12-aprel).
+> ⏸ **To'xtatilgan.** Hozir asosiy e'tibor — [JavaScript kursi](https://github.com/maxmudbekuz/36-day-javascript-challenge) va [Codewars](https://github.com/maxmudbekuz/CodeWars). Kurs tugagach, **24-fevral, 2027**dan boshlanadi (→ 14-aprel).
 
 ![Jarayon](https://img.shields.io/badge/jarayon-0%2F50_loyiha-e34f26?style=for-the-badge)
 
