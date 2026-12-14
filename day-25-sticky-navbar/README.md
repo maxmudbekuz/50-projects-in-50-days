@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| 📅 **Sana** | 2-yanvar, 2027 |
+| 📅 **Sana** | 20-mart, 2027 |
 | 🛠 **Texnologiyalar** | HTML · CSS · JavaScript |
 | 🚦 **Holat** | ⬜ Boshlanmagan |
 | 🌐 **Live demo** | — |
